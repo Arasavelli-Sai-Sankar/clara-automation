@@ -1,0 +1,23 @@
+{
+  "account_id": "account2",
+  "company_name": "account2",
+  "business_hours": {
+    "days": "",
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+  "services_supported": [],
+  "emergency_definition": [],
+  "emergency_routing_rules": {},
+  "call_transfer_rules": {},
+  "integration_constraints": [],
+  "questions_or_unknowns": [
+    "Business days not clearly specified",
+    "Business hours timing not clearly specified",
+    "Emergency types not clearly mentioned",
+    "Transfer process not described",
+    "Services supported not clearly specified"
+  ],
+  "version": "v2"
+}
